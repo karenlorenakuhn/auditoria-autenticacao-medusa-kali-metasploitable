@@ -1,3 +1,0 @@
-Auditoria de Autenticação FTP com Medusa e Análise de Login no DVWA
-
-Projeto prático em ambiente virtualizado controlado (Kali Linux e Metasploitable 2 em rede Host-Only) para validação de conectividade, auditoria de autenticação FTP com Medusa utilizando wordlist personalizada e análise de autenticação e código-fonte no módulo Brute Force do DVWA v1.0.7. Documenta limitações do experimento (wordlist reduzida e não execução de testes automatizados no DVWA e em SMB) e medidas de mitigação como senhas fortes, limitação de tentativas e monitoramento de autenticações.
